@@ -5,14 +5,14 @@ Welcome to the WEB5.0 wiki!
 ===========
 
 
- JSWORD is a Most Advanced Technology in  CWEB Technologies  which is advanced  business   and  invented  by  wilmix  jemin j
+ JSWORD is a Most Advanced Technology in   JWEB(JDOLLAR)    Technologies  which is advanced  business   and  invented  by  wilmix  jemin j
 
 
 
 JSWORD with  WEB5.0
 ==================
 
-JSWORD is a Most Advanced Technology in  CWEB Technologies...
+JSWORD is a Most Advanced Technology in   JWEB(JDOLLAR)    Technologies...
 
 So it is ranked as Rank Z'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
@@ -21,7 +21,7 @@ So it is ranked as Rank Z'''''''''''''''''''''''''''''''''''''''''''''''''''''''
 (Can't be determined)
 
 
-JSWORD for  CWEB  is  the   MostAdvancedTechnology with  AdvancedBusiness  invented  in   JAS technology
+JSWORD    is  the   MostAdvancedTechnology with  AdvancedBusiness  invented  in    JWEB(JDOLLAR)    technology
 
 by wilmix jemin j.
 
